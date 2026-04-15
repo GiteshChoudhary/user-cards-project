@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- FORM -->
+    <div class="form-card">
+      <h2>Add User</h2>
+      <form id="userForm" autocomplete="off">
+        <input id="name" type="text" placeholder="Name" required>
+        <input id="roll" type="text" placeholder="Role" required>
+        <textarea id="bio" placeholder="Bio" required></textarea>
+        <input id="photo" type="text" placeholder="Photo URL">
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <!-- USERS WILL APPEAR HERE -->
+    <div class="users"></div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
